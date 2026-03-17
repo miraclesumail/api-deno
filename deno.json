@@ -1,0 +1,7 @@
+{
+  "nodeModulesDir": "auto",
+  "imports": {
+    "@oak/oak": "https://deno.land/x/oak/mod.ts",
+    "@oak/helpers": "https://deno.land/x/oak/helpers.ts"
+  }
+}
